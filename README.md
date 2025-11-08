@@ -8,35 +8,12 @@ A Flutter application that demonstrates native Android integration with shake de
 - **Battery Monitor**: Real-time battery level monitoring with visual indicator
 - **Native Integration**: Uses Android platform channels for sensor and battery access
 
-## Screenshots 📸
+## Demo 📸
 
-- Shake to get random motivational quotes
-- Live battery percentage display
-- Smooth animations and modern UI
 
-## Requirements 📋
+https://github.com/user-attachments/assets/4b684b71-1347-4e1b-9cdf-9782be8d138b
 
-- Flutter SDK (3.0+)
-- Android Studio / VS Code
-- Android device or emulator (API 21+)
 
-## Installation 🚀
-
-1. Clone the repository:
-```bash
-git clone https://github.com/yourusername/shake_x_app.git
-cd shake_x_app
-```
-
-2. Install dependencies:
-```bash
-flutter pub get
-```
-
-3. Run the app:
-```bash
-flutter run
-```
 
 ## Project Structure 📁
 
@@ -74,13 +51,6 @@ The app uses two EventChannels:
 - `battery_level_stream` - Streams battery percentage
 - `shake_event_channel` - Streams shake events
 
-## Usage 💡
-
-1. Launch the app to see current battery level
-2. Navigate to "Shake Page"
-3. Shake your device to get random quotes
-4. Enjoy motivational messages!
-
 ## Customization 🎨
 
 ### Add More Quotes
@@ -93,6 +63,7 @@ final List<String> quotes = [
 ```
 
 ### Adjust Shake Sensitivity
+
 Modify the threshold in `MainActivity.kt`:
 ```kotlin
 if (speed > 800) { // Change this value
